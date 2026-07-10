@@ -1,0 +1,71 @@
+ChaseUniqueLimit: Limited to 1 Chase Unique
+
+Items: {
+	Headhunter: {
+		DisplayName: Headhunter
+		Tooltip:
+			'''
+			Slaying an enemy grants a stack of Soul Eater
+			Hitting a boss grants a stack, once every 1.5 seconds
+			Each stack grants {damage}% damage, {speed}% attack speed and {size}% melee weapon size
+			Up to {maxstacks} stacks; stacks fade after 20 seconds without a new one
+			Excels at clearing hordes, but ramps slowly against a lone boss
+			"The heart is meat. The head is where the Man is."
+			'''
+	}
+
+	Mageblood: {
+		DisplayName: Mageblood
+		Tooltip:
+			'''
+			Right-click with a potion on your cursor to socket its power
+			Holds up to {maxpotions} potions, granting their effects while worn
+			Socketed stat effects stack with drinking the potion itself
+			Right-click with the same potion again to unsocket it
+			"The alchemist's greatest trick: never letting the bottle run dry."
+			'''
+	}
+}
+
+Buffs: {
+	SoulEater: {
+		DisplayName: Soul Eater
+		Description: Consuming the souls of the slain
+	}
+}
+
+Configs: {
+	ChaseUniquesConfig: {
+		DisplayName: Chase Uniques
+
+		Headers: {
+			Headhunter: Headhunter
+			Mageblood: Mageblood
+		}
+
+		DamagePerStack: {
+			Label: Damage per stack (%)
+			Tooltip: Percent damage granted by each Soul Eater stack
+		}
+
+		AttackSpeedPerStack: {
+			Label: Attack speed per stack (%)
+			Tooltip: Percent attack speed granted by each Soul Eater stack
+		}
+
+		WeaponSizePerStack: {
+			Label: Melee weapon size per stack (%)
+			Tooltip: Percent melee weapon size granted by each Soul Eater stack
+		}
+
+		MaxStacks: {
+			Label: Maximum Soul Eater stacks
+			Tooltip: The final skull visual appears only at this cap
+		}
+
+		MaxPotions: {
+			Label: Maximum socketed potions
+			Tooltip: How many potions the Mageblood can hold at once
+		}
+	}
+}

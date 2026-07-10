@@ -1,0 +1,7 @@
+Adds Chase Unique belts inspired by Path of Exile. Only one Chase Unique can be equipped at a time.
+
+- Headhunter: slaying enemies grants stacking Soul Eater bonuses (damage, attack speed, melee weapon size), tracked by a soul-wreathed skull hovering above your head. Souls come only from kills, so it excels at clearing hordes but starves against bosses.
+
+- Mageblood: right-click it with a potion on your cursor to socket that potion's power (up to 4). Socketed stat potions apply permanently while worn and stack with drinking the potion itself.
+
+The belts cannot be crafted - they drop rarely from any enemy. Good luck, Exile.
